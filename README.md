@@ -39,7 +39,7 @@ bars=64
 
 在命令行中运行：
 
-python3 MUSIC_VISUALIZER.py
+python3 Analyzer_WebFFTPlayer.py
 
 启动后，服务默认监听 0.0.0.0:55556。在浏览器中访问 http://设备IP:55556 即可进入播放界面。
 
