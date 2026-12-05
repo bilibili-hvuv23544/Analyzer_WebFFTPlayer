@@ -63,7 +63,7 @@ python3 MUSIC_VISUALIZER.py
 - 静态资源内嵌于 Python 源码，单文件部署
 - 文件列表接口 /api/list 扫描 music_dir 下所有音频文件
 - Range 分片：按文件总大小动态切分为 30 段，每段最小 128KB，响应 206 Partial Content
-- 封面图提取：从 mp3 ID3 标签读取 APIC 帧，其他格式返回空白占位图
+- (人写的)封面图提取: 通过npm包:https://cdn.jsdelivr.net/npm/music-metadata@9/+esm
 - 默认封面图 /default/ 在内存中缓存一天
 
 前端：
