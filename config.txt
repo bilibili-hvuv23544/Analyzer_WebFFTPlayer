@@ -1,0 +1,3 @@
+music_dir=D:\
+fft_size=2048
+bars=32
