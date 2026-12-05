@@ -1,0 +1,2 @@
+# Analyzer_WebFFTPlayer
+一个可以在网页端执行可视化的网页播放器，使用Web Audio API执行FFT，Canvas绘制。基于板栗网页播放器。更新基本也会同步板栗网页播放器
